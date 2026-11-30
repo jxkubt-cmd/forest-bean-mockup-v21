@@ -1,7 +1,7 @@
 # Forest & Bean — website concept
 
-A concept website for Forest & Bean, 34A Christchurch Road, Ringwood BH24 1DN.
-Plain HTML, CSS and JavaScript — no build step.
+concept website for Forest & Bean, 34A Christchurch Road, Ringwood BH24 1DN.
+Plain HTML, CSS and JavaScript
 
 ## Files
 
@@ -14,15 +14,6 @@ Plain HTML, CSS and JavaScript — no build step.
 
 Open `index.html` through any static server (or GitHub Pages).
 If your computer has "reduce motion" turned on, add `?motion=full` to the URL to see the full animations.
-
-## Before launch
-
-- [ ] Replace the Unsplash placeholder photos with Forest & Bean's own photography
-- [ ] Replace the placeholder menu items with the real menu
-- [ ] Owners to approve or rewrite all story copy
-- [ ] Confirm opening hours
-- [ ] Add a cookie notice (the embedded Google Map sets cookies)
-- [ ] Point the domain at the hosting
 
 ## Credits
 
