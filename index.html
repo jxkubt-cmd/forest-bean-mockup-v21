@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en-GB" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Forest &amp; Bean — Coffee, community &amp; calm · Ringwood</title>
+  <meta name="description" content="Speciality coffee, honest baking and an unhurried room on Christchurch Road, Ringwood — on the edge of the New Forest. Open daily from 8am.">
+  <meta name="theme-color" content="#0f1a14">
+  <meta property="og:title" content="Forest & Bean — Ringwood">
+  <meta property="og:description" content="Coffee, community & calm on the edge of the New Forest.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1760479099643-b37a52e7c094?auto=format&fit=crop&w=1200&h=630&q=75">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1a14'/%3E%3Cellipse cx='32' cy='32' rx='14' ry='20' fill='none' stroke='%23e9dcc4' stroke-width='3'/%3E%3Cpath d='M32 13c-5 7 5 12 0 19s5 12 0 19' fill='none' stroke='%23e9dcc4' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Forest & Bean",
+    "slogan": "Coffee, community & calm",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "34A Christchurch Road",
+      "addressLocality": "Ringwood",
+      "postalCode": "BH24 1DN",
+      "addressCountry": "GB"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:00", "closes": "17:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "08:00", "closes": "16:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/forestbean_ringwood/"]
+  }
+  </script>
+  <script>
+    (function (d) {
+      var force = /[?&]motion=full\b/.test(location.search);
+      var calm = !force && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      d.classList.replace('no-js', calm ? 'no-js' : 'js');
+      if (force) d.classList.add('force-motion');
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ LOADER ============ -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="loader__mark" viewBox="0 0 80 112" fill="none">
+        <ellipse cx="40" cy="56" rx="34" ry="50" />
+        <path d="M40 8c-12 16 12 28 0 48s12 32 0 48" />
+        <path class="vein" d="M40 32l-12-8M40 48l14-9M40 64l-14-8M40 80l12-8" />
+      </svg>
+      <p class="loader__word"><span>Forest</span> <em>&amp;</em> <span>Bean</span></p>
+      <p class="loader__count mono"><span data-count>00</span></p>
+    </div>
+  </div>
+
+  <!-- ============ CANOPY + GRAIN (atmosphere) ============ -->
+  <div class="canopy" aria-hidden="true">
+    <div class="canopy__layer canopy__layer--a"></div>
+    <div class="canopy__layer canopy__layer--b"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ CURSOR ============ -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><span class="cursor__label"></span></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <a class="nav__brand" href="#top" aria-label="Forest & Bean — back to top">
+      <svg class="brandmark" viewBox="0 0 80 112" fill="none" aria-hidden="true">
+        <ellipse cx="40" cy="56" rx="34" ry="50" />
+        <path d="M40 8c-12 16 12 28 0 48s12 32 0 48" />
+      </svg>
+      <span>Forest <em>&amp;</em> Bean</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#story">Story</a>
+      <a href="#coffee">Coffee</a>
+      <a href="#counter">Counter</a>
+      <a href="#room">The Room</a>
+      <a href="#visit">Visit</a>
+      <span class="nav__indicator" aria-hidden="true"></span>
+    </nav>
+    <div class="nav__end">
+      <span class="status" data-status><i></i><span>Open today</span></span>
+      <a class="btn btn--pill magnetic" href="#visit"><span>Find us</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Mobile">
+      <a href="#story"><small class="mono">01</small>Story</a>
+      <a href="#coffee"><small class="mono">02</small>Coffee</a>
+      <a href="#counter"><small class="mono">03</small>Counter</a>
+      <a href="#room"><small class="mono">04</small>The Room</a>
+      <a href="#visit"><small class="mono">05</small>Visit</a>
+    </nav>
+    <div class="menu__foot">
+      <p>34A Christchurch Road<br>Ringwood BH24 1DN</p>
+      <p>Mon–Sat 8–5 · Sun 8–4</p>
+      <a href="https://www.instagram.com/forestbean_ringwood/" target="_blank" rel="noopener">Instagram ↗</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__media" data-hero-media>
+        <img src="https://images.unsplash.com/photo-1760479099643-b37a52e7c094?auto=format&fit=crop&w=2000&q=75"
+             srcset="https://images.unsplash.com/photo-1760479099643-b37a52e7c094?auto=format&fit=crop&w=900&q=70 900w,
+                     https://images.unsplash.com/photo-1760479099643-b37a52e7c094?auto=format&fit=crop&w=1600&q=75 1600w,
+                     https://images.unsplash.com/photo-1760479099643-b37a52e7c094?auto=format&fit=crop&w=2400&q=75 2400w"
+             sizes="100vw" alt="Morning sun breaking through mist on a woodland path" fetchpriority="high">
+      </div>
+      <div class="hero__veil"></div>
+      <div class="hero__motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      <div class="hero__content">
+        <p class="eyebrow eyebrow--light" data-hero-fade>Ringwood &nbsp;·&nbsp; On the edge of the New Forest</p>
+        <h1 class="hero__title" data-hero-title>
+          <span class="line"><span>A quieter</span></span>
+          <span class="line"><span><em>kind</em> of morning.</span></span>
+        </h1>
+        <div class="hero__foot" data-hero-fade>
+          <p>Speciality coffee, honest baking and an unhurried room on Christchurch&nbsp;Road. Pull up a chair — nobody's rushing you.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--cream magnetic" href="#visit" data-cursor="Visit"><span>Plan your visit</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="link-quiet" href="#counter">See the counter</a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="hero__inset" data-hero-inset>
+        <div class="hero__inset-img"><img src="https://images.unsplash.com/photo-1670404161009-29548c027d06?auto=format&fit=crop&w=700&h=900&q=75" alt="Hands cradling a flat white with latte art" loading="eager"></div>
+        <figcaption><span class="mono">No. 01</span> The flat white, poured to order</figcaption>
+      </figure>
+
+      <div class="hero__meta mono" data-hero-fade>
+        <span>50.85° N</span><span>1.79° W</span>
+      </div>
+      <a class="hero__scroll mono" href="#story" data-hero-fade aria-label="Scroll to our story"><span>Scroll</span><i></i></a>
+    </section>
+
+    <!-- ============ 01 STORY / MANIFESTO ============ -->
+    <section class="story" id="story">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mono">(01)</span> Our thinking</p>
+        <p class="manifesto" data-scrub-words>
+          Forest &amp; Bean is a small room with a simple idea: that the best part of a day is the part where <em>nothing is asked of you.</em> Good coffee. Honest baking. A table by the window, for as long as you like.
+        </p>
+        <div class="story__grid">
+          <figure class="story__img story__img--a reveal-img">
+            <div class="frame"><img src="https://images.unsplash.com/photo-1565650839149-2c48a094196c?auto=format&fit=crop&w=1100&h=1400&q=75" alt="Warm wooden tables and leather seating in a softly lit café" loading="lazy" data-parallax="-8"></div>
+          </figure>
+          <div class="story__text">
+            <p class="lede" data-reveal>We opened on Christchurch Road for the in-between hours — the coffee before the school run, the slow Saturday, the walk back from the forest with muddy boots and cold hands.</p>
+            <p data-reveal>No noise for the sake of it. No plastic urgency. Just people who care about doing a small number of things very well, and a door that's open from eight.</p>          </div>
+          <figure class="story__img story__img--b reveal-img">
+            <div class="frame"><img src="https://images.unsplash.com/photo-1588253137728-1e4dd0fe9a93?auto=format&fit=crop&w=800&h=1000&q=75" alt="A green plant on a wooden table beside a window" loading="lazy" data-parallax="10"></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 COFFEE ============ -->
+    <section class="coffee theme-dark" id="coffee">
+      <div class="wrap coffee__grid">
+        <figure class="coffee__main reveal-img">
+          <div class="frame"><img src="https://images.unsplash.com/photo-1609050471053-8636409f9f5b?auto=format&fit=crop&w=1200&h=1600&q=75" alt="Espresso pouring from a portafilter into a cup" loading="lazy" data-parallax="-10"></div>
+          <figcaption class="mono">Extraction · 28 seconds, give or take</figcaption>
+        </figure>
+        <div class="coffee__copy">
+          <p class="eyebrow eyebrow--light"><span class="mono">(02)</span> The coffee</p>
+          <h2 class="display" data-split>Roasted down the road. <em>Poured with patience.</em></h2>
+          <p class="coffee__body" data-reveal>Our beans come from <strong>Bad Hand Coffee</strong>, roasting a short drive away in Bournemouth. Fresh, traceable, and tasted at the bar before the first customer walks in — because a recipe is only a starting point.</p>
+          <figure class="coffee__aside reveal-img">
+            <div class="frame"><img src="https://images.unsplash.com/photo-1553292218-4892c2e7e1ae?auto=format&fit=crop&w=800&h=600&q=75" alt="Two portafilters filled with freshly ground coffee" loading="lazy"></div>
+          </figure>
+        </div>
+      </div>
+
+      <div class="wrap facts" role="list">
+        <div class="fact" role="listitem" data-reveal>
+          <span class="fact__big">08<sup>:00</sup></span>
+          <span class="fact__label">Doors open, seven days a week</span>
+        </div>
+        <div class="fact" role="listitem" data-reveal>
+          <span class="fact__big">BH<sup>24</sup></span>
+          <span class="fact__label">Christchurch Road, Ringwood</span>
+        </div>
+        <div class="fact" role="listitem" data-reveal>
+          <span class="fact__big">5<sup>/5</sup></span>
+          <span class="fact__label">Food hygiene rating — the top mark</span>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Coffee <em>·</em> Community <em>·</em> Calm <em>·</em> Coffee <em>·</em> Community <em>·</em> Calm <em>·</em>&nbsp;</span>
+          <span>Coffee <em>·</em> Community <em>·</em> Calm <em>·</em> Coffee <em>·</em> Community <em>·</em> Calm <em>·</em>&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 COUNTER / MENU ============ -->
+    <section class="counter" id="counter">
+      <div class="wrap">
+        <div class="counter__head">
+          <p class="eyebrow"><span class="mono">(03)</span> The counter</p>
+          <h2 class="display" data-split>A short menu, <em>made properly.</em></h2>
+          <p class="counter__note" data-reveal>It changes with the seasons and whatever's best that week. Hover to take a look — or better, come and see the counter for yourself.</p>
+        </div>
+
+        <div class="menu-list" data-menu-list>
+          <div class="menu-col">
+            <h3 class="menu-col__title mono">At the bar</h3>
+            <ul>
+              <li data-img="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Flat white</span><span class="mi__desc">Double shot, silky milk, nothing to hide behind</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1772134141698-c47b78663c55?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Espresso</span><span class="mi__desc">Bad Hand's house blend, dialled in daily</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1529892485617-25f63cd7b1e9?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Cortado</span><span class="mi__desc">Equal parts espresso and warm milk</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1495862433577-132cf20d7902?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Filter <em>of the week</em></span><span class="mi__desc">Ask what's on — we'll happily talk you through it</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1563311977-d285756282dc?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Proper hot chocolate</span><span class="mi__desc">Rich, dark, for after the forest walk</span>
+              </li>
+            </ul>
+          </div>
+          <div class="menu-col">
+            <h3 class="menu-col__title mono">From the oven</h3>
+            <ul>
+              <li data-img="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Butter croissant</span><span class="mi__desc">Shattering outside, soft as anything within</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1747459707229-7b1b7c8367e0?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Morning bake</span><span class="mi__desc">Whatever came out of the oven first — go early</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1612366747681-e4ca6992b1e9?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Toast <em>&amp; good things</em></span><span class="mi__desc">Thick-cut bread, proper butter, something seasonal</span>
+              </li>
+              <li data-img="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=600&h=750&q=75">
+                <span class="mi__name">Cake of the day</span><span class="mi__desc">Baked in small batches. When it's gone, it's gone</span>
+              </li>
+            </ul>
+            <p class="menu-col__aside">Dietary needs? Just ask — we'll tell you exactly what's in everything.</p>
+          </div>
+        </div>
+      </div>
+      <figure class="menu-float" aria-hidden="true"><div class="menu-float__inner"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="></div></figure>
+    </section>
+
+    <!-- ============ 04 A DAY ============ -->
+    <section class="day theme-dark" id="day" aria-labelledby="day-title">
+      <div class="wrap day__grid">
+        <div class="day__sticky">
+          <div class="day__stack" data-day-stack>
+            <img class="is-active" src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?auto=format&fit=crop&w=1200&h=1500&q=75" alt="A barista pouring milk into a coffee" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&h=1500&q=75" alt="People talking around tables in a café" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=1200&h=1500&q=75" alt="Coffee surrounded by freshly baked bread" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1557054209-7f508285fb9e?auto=format&fit=crop&w=1200&h=1500&q=75" alt="Ponies grazing on open heathland at sunset" loading="lazy">
+          </div>
+          <div class="day__clock mono" aria-hidden="true"><span data-day-time>08:00</span><i><b data-day-bar></b></i></div>
+        </div>
+        <div class="day__chapters">
+          <p class="eyebrow eyebrow--light"><span class="mono">(04)</span> A day at Forest &amp; Bean</p>
+          <h2 class="display" id="day-title" data-split>From first light <em>to last orders.</em></h2>
+
+          <article class="chapter" data-time="08:00">
+            <span class="chapter__time mono">08:00</span>
+            <h3>First light, first pour.</h3>
+            <p>The machine's been warming for an hour. Shots are tasted, grinders adjusted, the first bake is cooling on the counter. The regulars know: this is the best seat in the house.</p>
+          </article>
+          <article class="chapter" data-time="10:30">
+            <span class="chapter__time mono">10:30</span>
+            <h3>The mid-morning hum.</h3>
+            <p>Catch-ups, quiet laptops, a buggy parked by the door. Conversation at the volume of a good room — loud enough to feel alive, soft enough to think.</p>
+          </article>
+          <article class="chapter" data-time="13:00">
+            <span class="chapter__time mono">13:00</span>
+            <h3>Something from the oven.</h3>
+            <p>Toast piled with good things, a slice of whatever's just come out. Lunch the way it should be: unfussy, generous, eaten slowly.</p>
+          </article>
+          <article class="chapter" data-time="15:30">
+            <span class="chapter__time mono">15:30</span>
+            <h3>One for the walk.</h3>
+            <p>A cup to take into the afternoon. The New Forest starts minutes from our door — and there's no better company on the heath than something hot in your hands.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 THE ROOM / GALLERY ============ -->
+    <section class="room" id="room">
+      <div class="wrap">
+        <div class="room__head">
+          <p class="eyebrow"><span class="mono">(05)</span> The room</p>
+          <h2 class="display" data-split>Come for the coffee. <em>Stay for the light.</em></h2>
+        </div>
+        <div class="gallery" data-gallery>
+          <button class="g-item g-tall" data-cursor="View"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=900&h=1300&q=75" alt="Pendant lamps glowing over a café counter" loading="lazy"></button>
+          <button class="g-item" data-cursor="View"><img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=900&h=900&q=75" alt="A heart in latte foam, seen from above" loading="lazy"></button>
+          <button class="g-item g-wide" data-cursor="View"><img src="https://images.unsplash.com/photo-1747459707229-7b1b7c8367e0?auto=format&fit=crop&w=1200&h=800&q=75" alt="Freshly baked croissants on a tray" loading="lazy"></button>
+          <button class="g-item g-tall" data-cursor="View"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=900&h=1300&q=75" alt="Close-up of a barista pouring latte art" loading="lazy"></button>
+          <button class="g-item" data-cursor="View"><img src="https://images.unsplash.com/photo-1645374158583-90ef17f789ee?auto=format&fit=crop&w=900&h=1000&q=75" alt="Bluebells carpeting an English woodland in spring" loading="lazy"></button>
+          <button class="g-item g-tall" data-cursor="View"><img src="https://images.unsplash.com/photo-1551887196-72e32bfc7bf3?auto=format&fit=crop&w=900&h=1300&q=75" alt="A bar filled with hanging plants and warm light" loading="lazy"></button>
+          <button class="g-item g-wide" data-cursor="View"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1200&h=800&q=75" alt="Roasted coffee beans, close up" loading="lazy"></button>
+          <button class="g-item" data-cursor="View"><img src="https://images.unsplash.com/photo-1593443320739-77f74939d0da?auto=format&fit=crop&w=900&h=1000&q=75" alt="A cup and saucer on a wooden table" loading="lazy"></button>
+        </div>
+        <blockquote class="pullquote" data-reveal>
+          <p>“Coffee, community <em>&amp;</em> calm.”</p>
+          <cite class="mono">The house rules — all three of them</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ 06 DONE PROPERLY ============ -->
+    <section class="proper">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mono">(06)</span> Done properly</p>
+        <ol class="proper__list">
+          <li data-reveal>
+            <span class="proper__n mono">i.</span>
+            <h3>A local roast</h3>
+            <p>Every bean is roasted by Bad Hand Coffee in Bournemouth. Fewer miles, fresher cups, and a roaster we can actually pick up the phone to.</p>
+          </li>
+          <li data-reveal>
+            <span class="proper__n mono">ii.</span>
+            <h3>Nothing wasted</h3>
+            <p>What's left at the end of the day goes out as surprise bags on Too Good To Go. Good baking deserves to be eaten.</p>
+          </li>
+          <li data-reveal>
+            <span class="proper__n mono">iii.</span>
+            <h3>Kitchen standards</h3>
+            <p>Rated 5 — the highest score — for food hygiene. The things you can't see matter as much as the things you can.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 07 VISIT ============ -->
+    <section class="visit theme-dark" id="visit">
+      <div class="visit__bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1775381914192-cd254723242c?auto=format&fit=crop&w=2000&q=70" alt="" loading="lazy" data-parallax="-12"></div>
+      <div class="wrap visit__grid">
+        <div class="visit__intro">
+          <p class="eyebrow eyebrow--light"><span class="mono">(07)</span> Visit</p>
+          <h2 class="visit__title" data-split>Come in. <em>Stay a while.</em></h2>
+          <p class="visit__live" data-status-long><i></i><span>Checking today's hours…</span></p>
+          <address>
+            34A Christchurch Road<br>
+            Ringwood, Hampshire<br>
+            BH24 1DN
+          </address>
+          <div class="visit__ctas">
+            <a class="btn btn--cream magnetic" href="https://www.google.com/maps/dir/?api=1&destination=Forest+%26+Bean,+34A+Christchurch+Rd,+Ringwood+BH24+1DN" target="_blank" rel="noopener" data-cursor="Go"><span>Get directions</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+            <a class="btn btn--ghost magnetic" href="https://www.instagram.com/forestbean_ringwood/" target="_blank" rel="noopener"><span>@forestbean_ringwood</span></a>
+          </div>
+        </div>
+
+        <div class="visit__panel glass">
+          <h3 class="mono">Opening hours</h3>
+          <table class="hours" data-hours>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>8am – 5pm</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>8am – 5pm</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>8am – 5pm</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>8am – 5pm</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>8am – 5pm</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>8am – 5pm</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>8am – 4pm</td></tr>
+            </tbody>
+          </table>
+          <div class="map">
+            <iframe title="Map showing Forest & Bean on Christchurch Road, Ringwood" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=34A%20Christchurch%20Rd%2C%20Ringwood%20BH24%201DN&z=16&output=embed"></iframe>
+          </div>
+          <p class="visit__tip">A short stroll from Ringwood Market Place — and the perfect first (or last) stop on a day in the New Forest.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer theme-dark">
+    <div class="wrap footer__top">
+      <p class="footer__line">The forest is <em>just</em> that way.<br>The coffee is right here.</p>
+      <div class="footer__cols">
+        <div><h4 class="mono">Find us</h4><p>34A Christchurch Road<br>Ringwood BH24 1DN</p></div>
+        <div><h4 class="mono">Hours</h4><p>Mon–Sat 8–5<br>Sunday 8–4</p></div>
+        <div><h4 class="mono">Follow</h4><p><a class="ulink" href="https://www.instagram.com/forestbean_ringwood/" target="_blank" rel="noopener">Instagram</a><br><a class="ulink" href="https://www.badhandcoffee.com/" target="_blank" rel="noopener">Our roaster</a></p></div>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true"><span>Forest</span><em>&amp;</em><span>Bean</span></div>
+    <div class="wrap footer__base mono">
+      <span>© <span data-year>2026</span> Forest &amp; Bean Ltd</span>
+      <a href="#top" class="ulink">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" aria-label="Close">Close <span>×</span></button>
+    <button class="lightbox__nav lightbox__prev" aria-label="Previous image">←</button>
+    <figure class="lightbox__fig"><img alt=""><figcaption class="mono"></figcaption></figure>
+    <button class="lightbox__nav lightbox__next" aria-label="Next image">→</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
